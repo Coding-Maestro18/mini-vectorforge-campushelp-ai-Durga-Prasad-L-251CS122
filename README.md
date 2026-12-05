@@ -6,6 +6,9 @@ A small RAG app that answers student questions **only** from the NITK Academic &
 You can switch between **No RAG**, **Keyword** (BM25), **Semantic** (ChromaDB + Hugging Face embeddings) and
 **Hybrid** (Reciprocal Rank Fusion) to compare them live.
 
+## Video Links
+Code Explanation: https://drive.google.com/file/d/1-ttuU-3DHTQVEKiEYD4n8i2qRmN_jDwY/view?usp=drive_link
+Demo: https://drive.google.com/file/d/11GpcFhdgu9CxNJ5DVJUbfhTpdTQlUtKj/view?usp=drive_link
 ## Files
 
 | File | What it does |
