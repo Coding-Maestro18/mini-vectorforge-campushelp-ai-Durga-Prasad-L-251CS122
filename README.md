@@ -1,7 +1,7 @@
 # CampusHelp AI 🎓
 
 A small RAG app that answers student questions **only** from the NITK Academic & Hostel Rulebook
-(`campus_handbook.pdf`), and cites the chunks it used. If the handbook doesn't have the answer, it says so.
+(`campus_handbook.pdf`), and cite the chunks it used. If the handbook doesn't have the answer, it says so.
 
 You can switch between **No RAG**, **Keyword** (BM25), **Semantic** (ChromaDB + Hugging Face embeddings) and
 **Hybrid** (Reciprocal Rank Fusion) to compare them live.
